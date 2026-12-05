@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8ead77ad3e1620fc436dc1557f7eff16",
+    "content-hash": "1ae9d24c32496181d3aea809dcf26319",
     "packages": [
         {
             "name": "psr/container",
@@ -57,33 +57,36 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00"
+            "time": "2021-11-05T16:47:00+00:00",
+            "published-time": "2021-11-05T16:53:27+00:00"
         },
         {
             "name": "stougeiro/base",
-            "version": "v0.5.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/base.git",
-                "reference": "a5625917385bb75942d615fc042c630959b2eb61"
+                "reference": "420432328b2abbc6573d35a8a12ce66264fb7f22"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/base/zipball/a5625917385bb75942d615fc042c630959b2eb61",
-                "reference": "a5625917385bb75942d615fc042c630959b2eb61",
+                "url": "https://api.github.com/repos/stougeiro/base/zipball/420432328b2abbc6573d35a8a12ce66264fb7f22",
+                "reference": "420432328b2abbc6573d35a8a12ce66264fb7f22",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "php": ">=8.2",
+                "php": "^8.3",
                 "stougeiro/base-contract": "^0.1.1",
-                "stougeiro/container": "^4.0",
-                "stougeiro/http": "^2.2"
+                "stougeiro/container": "^0.1",
+                "stougeiro/http": "^0.1",
+                "stougeiro/structure-contract": "^0.1",
+                "stougeiro/structure-immutable": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
                 "phpstan/phpstan": "^2.2",
-                "stougeiro/router": "^1.0"
+                "stougeiro/router": "^0.1"
             },
             "type": "library",
             "autoload": {
@@ -106,7 +109,7 @@
                     "email": "sidneytougeiro@gmail.com"
                 }
             ],
-            "description": "Opinionated PHP 8.2 foundation for small HTTP applications: request kernel, routing, controllers, module middleware, error handling, configuration and logging.",
+            "description": "Opinionated PHP 8.3 foundation for small HTTP applications: request kernel, routing, controllers, module middleware, error handling, configuration and logging.",
             "keywords": [
                 "configuration",
                 "controllers",
@@ -116,7 +119,7 @@
                 "logging",
                 "microframework",
                 "middleware",
-                "php82",
+                "php83",
                 "router",
                 "routing"
             ],
@@ -130,7 +133,8 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-11-01T23:17:52+00:00"
+            "time": "2026-12-05T20:15:53+00:00",
+            "published-time": "2026-12-05T20:20:52+00:00"
         },
         {
             "name": "stougeiro/base-contract",
@@ -138,26 +142,26 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/base-contract.git",
-                "reference": "0c054b1e36ee3c389c0d26c9d66b6550e648f64e"
+                "reference": "e627bf5a647506732e2f84eb71160cd3104e56e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/base-contract/zipball/0c054b1e36ee3c389c0d26c9d66b6550e648f64e",
-                "reference": "0c054b1e36ee3c389c0d26c9d66b6550e648f64e",
+                "url": "https://api.github.com/repos/stougeiro/base-contract/zipball/e627bf5a647506732e2f84eb71160cd3104e56e7",
+                "reference": "e627bf5a647506732e2f84eb71160cd3104e56e7",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/container-contract": "^4.0",
-                "stougeiro/http-contract": "^4.1",
-                "stougeiro/immutable": "^2.0",
-                "stougeiro/router-contract": "^2.1"
+                "php": "^8.3",
+                "stougeiro/container-contract": "^0.1",
+                "stougeiro/http-contract": "^0.1",
+                "stougeiro/router-contract": "^0.1",
+                "stougeiro/structure-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
                 "phpstan/phpstan": "^2.2",
-                "stougeiro/container": "^4.0",
-                "stougeiro/http": "^2.2"
+                "stougeiro/container": "^0.1",
+                "stougeiro/http": "^0.1"
             },
             "type": "library",
             "autoload": {
@@ -195,25 +199,26 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-11-01T23:13:55+00:00"
+            "time": "2026-12-05T15:52:44+00:00",
+            "published-time": "2026-12-05T16:28:49+00:00"
         },
         {
             "name": "stougeiro/cache",
-            "version": "v2.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/cache.git",
-                "reference": "cd8ecc2cb9b5c96a1b6cd719ebae130b1ae64b6d"
+                "reference": "558a706469a21adc09e4896a6f297fc1edd404a9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/cache/zipball/cd8ecc2cb9b5c96a1b6cd719ebae130b1ae64b6d",
-                "reference": "cd8ecc2cb9b5c96a1b6cd719ebae130b1ae64b6d",
+                "url": "https://api.github.com/repos/stougeiro/cache/zipball/558a706469a21adc09e4896a6f297fc1edd404a9",
+                "reference": "558a706469a21adc09e4896a6f297fc1edd404a9",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/cache-contract": "^1.0"
+                "php": "^8.3",
+                "stougeiro/cache-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
@@ -259,24 +264,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-04T05:56:00+00:00"
+            "time": "2026-11-30T19:20:55+00:00",
+            "published-time": "2026-12-02T03:03:48+00:00"
         },
         {
             "name": "stougeiro/cache-contract",
-            "version": "v1.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/cache-contract.git",
-                "reference": "688c7e9a32bf25194ee8fbf6041cbf56f0850c55"
+                "reference": "d64e86183a6ceefd01a3349b1b5db27745c504bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/cache-contract/zipball/688c7e9a32bf25194ee8fbf6041cbf56f0850c55",
-                "reference": "688c7e9a32bf25194ee8fbf6041cbf56f0850c55",
+                "url": "https://api.github.com/repos/stougeiro/cache-contract/zipball/d64e86183a6ceefd01a3349b1b5db27745c504bd",
+                "reference": "d64e86183a6ceefd01a3349b1b5db27745c504bd",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -322,25 +328,27 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-08-19T17:55:40+00:00"
+            "time": "2026-11-29T00:32:15+00:00",
+            "published-time": "2026-11-29T05:10:05+00:00"
         },
         {
             "name": "stougeiro/container",
-            "version": "v4.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/container.git",
-                "reference": "6234d8681eff487ec6de64c30991fc25d83c734f"
+                "reference": "09391ce71b3220959e815e5cded0e85c42465f41"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/container/zipball/6234d8681eff487ec6de64c30991fc25d83c734f",
-                "reference": "6234d8681eff487ec6de64c30991fc25d83c734f",
+                "url": "https://api.github.com/repos/stougeiro/container/zipball/09391ce71b3220959e815e5cded0e85c42465f41",
+                "reference": "09391ce71b3220959e815e5cded0e85c42465f41",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/container-contract": "^4.0"
+                "php": "^8.3",
+                "psr/container": "^2.0",
+                "stougeiro/container-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
@@ -390,24 +398,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-22T15:45:36+00:00"
+            "time": "2026-11-29T21:43:35+00:00",
+            "published-time": "2026-11-30T02:02:30+00:00"
         },
         {
             "name": "stougeiro/container-contract",
-            "version": "v4.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/container-contract.git",
-                "reference": "4825fafaa758524ab35150179d5f2ca20f1d51b6"
+                "reference": "ee985186b3c59698aa0f2ffc763c9d096c8f4d0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/container-contract/zipball/4825fafaa758524ab35150179d5f2ca20f1d51b6",
-                "reference": "4825fafaa758524ab35150179d5f2ca20f1d51b6",
+                "url": "https://api.github.com/repos/stougeiro/container-contract/zipball/ee985186b3c59698aa0f2ffc763c9d096c8f4d0c",
+                "reference": "ee985186b3c59698aa0f2ffc763c9d096c8f4d0c",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
+                "php": "^8.3",
                 "psr/container": "^2.0"
             },
             "require-dev": {
@@ -452,25 +461,26 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-22T14:08:20+00:00"
+            "time": "2026-11-29T01:16:55+00:00",
+            "published-time": "2026-11-29T05:08:30+00:00"
         },
         {
             "name": "stougeiro/event",
-            "version": "v1.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/event.git",
-                "reference": "062907f493dc8876d72e56c6aa8d5edb13a2c750"
+                "reference": "452126da3373f20135eba8c09e57cb63e15b6828"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/event/zipball/062907f493dc8876d72e56c6aa8d5edb13a2c750",
-                "reference": "062907f493dc8876d72e56c6aa8d5edb13a2c750",
+                "url": "https://api.github.com/repos/stougeiro/event/zipball/452126da3373f20135eba8c09e57cb63e15b6828",
+                "reference": "452126da3373f20135eba8c09e57cb63e15b6828",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/event-contract": "^1.0"
+                "php": "^8.3",
+                "stougeiro/event-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
@@ -495,6 +505,20 @@
                     "email": "sidneytougeiro@gmail.com"
                 }
             ],
+            "description": "Lightweight event dispatcher with wildcard pattern matching and automatic deduplication. Dispatch string-based events, register invokable listeners, and load configurations from PHP files — all with zero cache overhead.",
+            "keywords": [
+                "deduplication",
+                "dispatcher",
+                "event",
+                "event-dispatcher",
+                "framework-agnostic",
+                "lightweight",
+                "listener",
+                "mediator",
+                "observer",
+                "pubsub",
+                "wildcard"
+            ],
             "support": {
                 "issues": "https://github.com/stougeiro/event/issues",
                 "source": "https://github.com/stougeiro/event"
@@ -505,24 +529,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-09-10T23:21:48+00:00"
+            "time": "2026-12-02T14:03:35+00:00",
+            "published-time": "2026-12-02T14:16:12+00:00"
         },
         {
             "name": "stougeiro/event-contract",
-            "version": "v1.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/event-contract.git",
-                "reference": "6dbbf1808605ce4975a68711ca4bccc0d8507543"
+                "reference": "095151ac7aa21cb88f19b3485443c3766072f447"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/event-contract/zipball/6dbbf1808605ce4975a68711ca4bccc0d8507543",
-                "reference": "6dbbf1808605ce4975a68711ca4bccc0d8507543",
+                "url": "https://api.github.com/repos/stougeiro/event-contract/zipball/095151ac7aa21cb88f19b3485443c3766072f447",
+                "reference": "095151ac7aa21cb88f19b3485443c3766072f447",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -568,29 +593,31 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-08-19T19:34:54+00:00"
+            "time": "2026-11-28T23:41:04+00:00",
+            "published-time": "2026-11-29T05:06:49+00:00"
         },
         {
             "name": "stougeiro/http",
-            "version": "v2.2.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/http.git",
-                "reference": "dfc248d72ef1455a103f7b385a03ed66320f55c9"
+                "reference": "0d969995d88b607ca6bc6a9d560667f328b40c2e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/http/zipball/dfc248d72ef1455a103f7b385a03ed66320f55c9",
-                "reference": "dfc248d72ef1455a103f7b385a03ed66320f55c9",
+                "url": "https://api.github.com/repos/stougeiro/http/zipball/0d969995d88b607ca6bc6a9d560667f328b40c2e",
+                "reference": "0d969995d88b607ca6bc6a9d560667f328b40c2e",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/http-contract": "^4.1"
+                "php": "^8.3",
+                "stougeiro/http-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
-                "phpstan/phpstan": "^2.2"
+                "phpstan/phpstan": "^2.2",
+                "stougeiro/bench": "^0.2"
             },
             "type": "library",
             "autoload": {
@@ -633,24 +660,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-22T00:22:15+00:00"
+            "time": "2026-12-04T21:11:49+00:00",
+            "published-time": "2026-12-04T22:05:39+00:00"
         },
         {
             "name": "stougeiro/http-contract",
-            "version": "v4.1.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/http-contract.git",
-                "reference": "c25b430d4b19160b3c48c8a160d00a821e799a0c"
+                "reference": "ece1cb4c106660a9a9f4471681dcb5eb9fce36ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/http-contract/zipball/c25b430d4b19160b3c48c8a160d00a821e799a0c",
-                "reference": "c25b430d4b19160b3c48c8a160d00a821e799a0c",
+                "url": "https://api.github.com/repos/stougeiro/http-contract/zipball/ece1cb4c106660a9a9f4471681dcb5eb9fce36ef",
+                "reference": "ece1cb4c106660a9a9f4471681dcb5eb9fce36ef",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -700,95 +728,28 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-22T00:00:31+00:00"
-        },
-        {
-            "name": "stougeiro/immutable",
-            "version": "v2.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/stougeiro/immutable.git",
-                "reference": "72cc71c33b74aee69fcbf0a41ba4d1597bcd1803"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/immutable/zipball/72cc71c33b74aee69fcbf0a41ba4d1597bcd1803",
-                "reference": "72cc71c33b74aee69fcbf0a41ba4d1597bcd1803",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.2"
-            },
-            "require-dev": {
-                "pestphp/pest": "^3.8",
-                "phpstan/phpstan": "^2.2"
-            },
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "src/functions.php"
-                ],
-                "psr-4": {
-                    "STDW\\Immutable\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "stougeiro",
-                    "email": "sidneytougeiro@gmail.com"
-                }
-            ],
-            "description": "Immutable data structures for PHP arrays, providing strict separation between lists and objects, safe access semantics, key validation, and a clean, predictable API for defensive and expressive programming.",
-            "keywords": [
-                "array",
-                "clean-architecture",
-                "collection",
-                "data-structure",
-                "ddd",
-                "defensive-programming",
-                "dto",
-                "immutability",
-                "immutable",
-                "php",
-                "readonly",
-                "safe-access",
-                "typed-array",
-                "value-object"
-            ],
-            "support": {
-                "issues": "https://github.com/stougeiro/immutable/issues",
-                "source": "https://github.com/stougeiro/immutable"
-            },
-            "funding": [
-                {
-                    "url": "https://www.buymeacoffee.com/stougeiro",
-                    "type": "buymeacoffee"
-                }
-            ],
-            "time": "2026-09-16T02:17:18+00:00"
+            "time": "2026-11-29T01:16:59+00:00",
+            "published-time": "2026-11-29T05:05:08+00:00"
         },
         {
             "name": "stougeiro/pdo-contract",
-            "version": "v1.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/pdo-contract.git",
-                "reference": "9633236b944477bd3cd682467c3490f56a0066de"
+                "reference": "45f60a8ac68a935324b0fc371c75906f7867408a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/pdo-contract/zipball/9633236b944477bd3cd682467c3490f56a0066de",
-                "reference": "9633236b944477bd3cd682467c3490f56a0066de",
+                "url": "https://api.github.com/repos/stougeiro/pdo-contract/zipball/45f60a8ac68a935324b0fc371c75906f7867408a",
+                "reference": "45f60a8ac68a935324b0fc371c75906f7867408a",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
+                "pestphp/pest": "^3.8",
                 "phpstan/phpstan": "^2.2"
             },
             "type": "library",
@@ -832,30 +793,32 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-20T15:43:36+00:00"
+            "time": "2026-11-29T04:44:45+00:00",
+            "published-time": "2026-11-29T05:05:55+00:00"
         },
         {
             "name": "stougeiro/pdo-database",
-            "version": "v1.0.1",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/pdo-database.git",
-                "reference": "f9a50df0ad0c1ab2a4e034bd880e5f8befa23170"
+                "reference": "f2d8e2ea367f335825d861fedf2ff4ad6e8f4a24"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/pdo-database/zipball/f9a50df0ad0c1ab2a4e034bd880e5f8befa23170",
-                "reference": "f9a50df0ad0c1ab2a4e034bd880e5f8befa23170",
+                "url": "https://api.github.com/repos/stougeiro/pdo-database/zipball/f2d8e2ea367f335825d861fedf2ff4ad6e8f4a24",
+                "reference": "f2d8e2ea367f335825d861fedf2ff4ad6e8f4a24",
                 "shasum": ""
             },
             "require": {
                 "ext-pdo": "*",
-                "php": ">=8.2",
-                "stougeiro/pdo-contract": "^1.0.0"
+                "php": "^8.3",
+                "stougeiro/pdo-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
-                "phpstan/phpstan": "^2.2"
+                "phpstan/phpstan": "^2.2",
+                "stougeiro/bench": "^0.2"
             },
             "suggest": {
                 "ext-pdo_mysql": "For the mysql/mariadb driver",
@@ -905,33 +868,35 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-20T19:18:19+00:00"
+            "time": "2026-12-04T05:18:30+00:00",
+            "published-time": "2026-12-05T00:23:32+00:00"
         },
         {
             "name": "stougeiro/router",
-            "version": "v1.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/router.git",
-                "reference": "d86fc07edcea088007f02d8915730542f960f86a"
+                "reference": "af31463a900945a0364f5e72598583c8b09f1d13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/router/zipball/d86fc07edcea088007f02d8915730542f960f86a",
-                "reference": "d86fc07edcea088007f02d8915730542f960f86a",
+                "url": "https://api.github.com/repos/stougeiro/router/zipball/af31463a900945a0364f5e72598583c8b09f1d13",
+                "reference": "af31463a900945a0364f5e72598583c8b09f1d13",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/cache-contract": "^1.0",
-                "stougeiro/router-contract": "^2.0",
-                "stougeiro/support": "^2.0"
+                "php": "^8.3",
+                "stougeiro/cache-contract": "^0.1",
+                "stougeiro/router-contract": "^0.1",
+                "stougeiro/support": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
                 "phpstan/phpstan": "^2.2",
-                "stougeiro/cache": "^2.0",
-                "stougeiro/http": "^2.1"
+                "stougeiro/bench": "^0.2",
+                "stougeiro/cache": "^0.1",
+                "stougeiro/http": "^0.1"
             },
             "type": "library",
             "autoload": {
@@ -952,6 +917,25 @@
                     "email": "sidneytougeiro@gmail.com"
                 }
             ],
+            "description": "Minimalist, high-performance router for PHP 8.3+ focused exclusively on route resolution. Returns controller + variables with dual cache support (file/sqlite), PHPStan Level 9 compliance, and strict separation of responsibilities.",
+            "keywords": [
+                "PHPStan",
+                "cache",
+                "declarative-routing",
+                "file-cache",
+                "framework-agnostic",
+                "http",
+                "modular-routing",
+                "performance",
+                "psr-7",
+                "route",
+                "route-matching",
+                "route-resolution",
+                "router",
+                "routing",
+                "sqlite",
+                "type-safe"
+            ],
             "support": {
                 "issues": "https://github.com/stougeiro/router/issues",
                 "source": "https://github.com/stougeiro/router"
@@ -962,25 +946,26 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-06T00:57:41+00:00"
+            "time": "2026-12-05T00:06:55+00:00",
+            "published-time": "2026-12-05T00:12:05+00:00"
         },
         {
             "name": "stougeiro/router-contract",
-            "version": "v2.1.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/router-contract.git",
-                "reference": "5c582bfb674cf1b8e2d5e7eae39efb2e34522b78"
+                "reference": "7ed1e6cd2527e04264cfcf0f1c9962e7988a71fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/router-contract/zipball/5c582bfb674cf1b8e2d5e7eae39efb2e34522b78",
-                "reference": "5c582bfb674cf1b8e2d5e7eae39efb2e34522b78",
+                "url": "https://api.github.com/repos/stougeiro/router-contract/zipball/7ed1e6cd2527e04264cfcf0f1c9962e7988a71fe",
+                "reference": "7ed1e6cd2527e04264cfcf0f1c9962e7988a71fe",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/http-contract": "^4.0"
+                "php": "^8.3",
+                "stougeiro/http-contract": "^0.1"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -1010,7 +995,6 @@
                 "interface",
                 "modular-routing",
                 "psr",
-                "psr-7",
                 "request-handler",
                 "route",
                 "route-collection",
@@ -1028,29 +1012,31 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-01T15:25:03+00:00"
+            "time": "2026-11-29T05:07:55+00:00",
+            "published-time": "2026-11-29T05:13:12+00:00"
         },
         {
             "name": "stougeiro/session",
-            "version": "v2.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/session.git",
-                "reference": "0b5a996816d5e4246539d275353755e35d27e577"
+                "reference": "42ede08129b84389f01bc634744dadb12841e80b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/session/zipball/0b5a996816d5e4246539d275353755e35d27e577",
-                "reference": "0b5a996816d5e4246539d275353755e35d27e577",
+                "url": "https://api.github.com/repos/stougeiro/session/zipball/42ede08129b84389f01bc634744dadb12841e80b",
+                "reference": "42ede08129b84389f01bc634744dadb12841e80b",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/session-contract": "^4.0"
+                "php": "^8.3",
+                "stougeiro/session-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
-                "phpstan/phpstan": "^2.2"
+                "phpstan/phpstan": "^2.2",
+                "stougeiro/bench": "^0.2"
             },
             "type": "library",
             "autoload": {
@@ -1097,24 +1083,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-09-16T00:52:43+00:00"
+            "time": "2026-12-03T22:20:20+00:00",
+            "published-time": "2026-12-03T22:32:57+00:00"
         },
         {
             "name": "stougeiro/session-contract",
-            "version": "v4.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/session-contract.git",
-                "reference": "159712b874172a89ffde2e796ae56519394c9eaa"
+                "reference": "e93c91823efa1cd40b31f4b22f702a0cef1bc127"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/session-contract/zipball/159712b874172a89ffde2e796ae56519394c9eaa",
-                "reference": "159712b874172a89ffde2e796ae56519394c9eaa",
+                "url": "https://api.github.com/repos/stougeiro/session-contract/zipball/e93c91823efa1cd40b31f4b22f702a0cef1bc127",
+                "reference": "e93c91823efa1cd40b31f4b22f702a0cef1bc127",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -1162,24 +1149,155 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-09-15T20:16:46+00:00"
+            "time": "2026-11-29T01:17:04+00:00",
+            "published-time": "2026-11-29T05:06:23+00:00"
         },
         {
-            "name": "stougeiro/support",
-            "version": "v2.0.0",
+            "name": "stougeiro/structure-contract",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/stougeiro/support.git",
-                "reference": "f353203ddbe022c8fa0db809e3ab8c214b5ea278"
+                "url": "https://github.com/stougeiro/structure-contract.git",
+                "reference": "5a337f7e1ae7106c4b25098fbedf520a3caeba14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/support/zipball/f353203ddbe022c8fa0db809e3ab8c214b5ea278",
-                "reference": "f353203ddbe022c8fa0db809e3ab8c214b5ea278",
+                "url": "https://api.github.com/repos/stougeiro/structure-contract/zipball/5a337f7e1ae7106c4b25098fbedf520a3caeba14",
+                "reference": "5a337f7e1ae7106c4b25098fbedf520a3caeba14",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "STDW\\Contract\\Structure\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "stougeiro",
+                    "email": "sidneytougeiro@gmail.com"
+                }
+            ],
+            "description": "Contracts for structured data: immutable structures and schema validation.",
+            "keywords": [
+                "contract",
+                "immutable",
+                "interface",
+                "php",
+                "schema",
+                "structure",
+                "validation"
+            ],
+            "support": {
+                "issues": "https://github.com/stougeiro/structure-contract/issues",
+                "source": "https://github.com/stougeiro/structure-contract"
+            },
+            "funding": [
+                {
+                    "url": "https://www.buymeacoffee.com/stougeiro",
+                    "type": "buymeacoffee"
+                }
+            ],
+            "time": "2026-12-01T12:38:38+00:00",
+            "published-time": "2026-12-01T16:23:22+00:00"
+        },
+        {
+            "name": "stougeiro/structure-immutable",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/stougeiro/structure-immutable.git",
+                "reference": "8eeac2c0bdbce05a8c5118a386dd355ca3c9f2d0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/stougeiro/structure-immutable/zipball/8eeac2c0bdbce05a8c5118a386dd355ca3c9f2d0",
+                "reference": "8eeac2c0bdbce05a8c5118a386dd355ca3c9f2d0",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "stougeiro/structure-contract": "^0.1"
+            },
+            "require-dev": {
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.2"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/functions.php"
+                ],
+                "psr-4": {
+                    "STDW\\Structure\\Immutable\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "stougeiro",
+                    "email": "sidneytougeiro@gmail.com"
+                }
+            ],
+            "description": "Immutable data structures for PHP arrays, providing strict separation between lists and objects, safe access semantics, key validation, and a clean, predictable API for defensive and expressive programming.",
+            "keywords": [
+                "array",
+                "clean-architecture",
+                "collection",
+                "data-structure",
+                "ddd",
+                "defensive-programming",
+                "dto",
+                "immutability",
+                "immutable",
+                "php",
+                "readonly",
+                "safe-access",
+                "typed-array",
+                "value-object"
+            ],
+            "support": {
+                "issues": "https://github.com/stougeiro/structure-immutable/issues",
+                "source": "https://github.com/stougeiro/structure-immutable"
+            },
+            "funding": [
+                {
+                    "url": "https://www.buymeacoffee.com/stougeiro",
+                    "type": "buymeacoffee"
+                }
+            ],
+            "time": "2026-12-01T18:40:36+00:00",
+            "published-time": "2026-12-02T01:25:46+00:00"
+        },
+        {
+            "name": "stougeiro/support",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/stougeiro/support.git",
+                "reference": "83c558bf8924784d92ed492bf48c5bc059a951f4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/stougeiro/support/zipball/83c558bf8924784d92ed492bf48c5bc059a951f4",
+                "reference": "83c558bf8924784d92ed492bf48c5bc059a951f4",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
@@ -1201,7 +1319,7 @@
                     "email": "sidneytougeiro@gmail.com"
                 }
             ],
-            "description": "Lightweight PHP 8.2+ utilities for arrays, strings, dates, passwords, files, base64, and TTL — zero dependencies, PHPStan Level 9.",
+            "description": "Lightweight, dependency-free PHP 8.3+ static helpers for arrays, strings, dates, passwords, filesystem operations, URL-safe Base64 and TTL values.",
             "keywords": [
                 "array",
                 "base64",
@@ -1229,25 +1347,26 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-09-20T20:47:36+00:00"
+            "time": "2026-12-02T17:47:12+00:00",
+            "published-time": "2026-12-02T17:48:10+00:00"
         },
         {
             "name": "stougeiro/view",
-            "version": "v2.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/view.git",
-                "reference": "7d0ab2fba1c038039a808e2d29979dd6518e58f0"
+                "reference": "7ea9ebad4f1d23f2eda89632b8d940bcbf619d15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/view/zipball/7d0ab2fba1c038039a808e2d29979dd6518e58f0",
-                "reference": "7d0ab2fba1c038039a808e2d29979dd6518e58f0",
+                "url": "https://api.github.com/repos/stougeiro/view/zipball/7ea9ebad4f1d23f2eda89632b8d940bcbf619d15",
+                "reference": "7ea9ebad4f1d23f2eda89632b8d940bcbf619d15",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "stougeiro/view-contract": "^2.0"
+                "php": "^8.3",
+                "stougeiro/view-contract": "^0.1"
             },
             "require-dev": {
                 "pestphp/pest": "^3.8",
@@ -1291,24 +1410,25 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-21T17:17:55+00:00"
+            "time": "2026-12-03T12:45:26+00:00",
+            "published-time": "2026-12-03T16:14:56+00:00"
         },
         {
             "name": "stougeiro/view-contract",
-            "version": "v2.0.0",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stougeiro/view-contract.git",
-                "reference": "536a78ed5ade5d18291c9f97a7fc3b111dd43c2c"
+                "reference": "21485b1733a33ccf2440e128d374e0bf3800c43a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stougeiro/view-contract/zipball/536a78ed5ade5d18291c9f97a7fc3b111dd43c2c",
-                "reference": "536a78ed5ade5d18291c9f97a7fc3b111dd43c2c",
+                "url": "https://api.github.com/repos/stougeiro/view-contract/zipball/21485b1733a33ccf2440e128d374e0bf3800c43a",
+                "reference": "21485b1733a33ccf2440e128d374e0bf3800c43a",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": "^8.3"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2"
@@ -1331,9 +1451,8 @@
             ],
             "description": "A minimal and extensible view contract for PHP, providing alias‑based view resolution, global data sharing, and pluggable rendering engines.",
             "keywords": [
-                "View Engine",
                 "alias",
-                "alias manager",
+                "alias-manager",
                 "contract",
                 "extensible",
                 "interface",
@@ -1343,8 +1462,9 @@
                 "resolver",
                 "template",
                 "view",
-                "view alias",
-                "view manager"
+                "view-alias",
+                "view-engine",
+                "view-manager"
             ],
             "support": {
                 "issues": "https://github.com/stougeiro/view-contract/issues",
@@ -1356,7 +1476,8 @@
                     "type": "buymeacoffee"
                 }
             ],
-            "time": "2026-10-21T17:05:48+00:00"
+            "time": "2026-11-28T23:41:24+00:00",
+            "published-time": "2026-11-29T05:05:34+00:00"
         }
     ],
     "packages-dev": [
@@ -1451,24 +1572,25 @@
                     "type": "paypal"
                 }
             ],
-            "time": "2026-10-04T06:17:44+00:00"
+            "time": "2026-10-04T06:17:44+00:00",
+            "published-time": "2026-10-04T06:18:50+00:00"
         },
         {
             "name": "doctrine/deprecations",
-            "version": "1.1.6",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/deprecations.git",
-                "reference": "d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca"
+                "reference": "d2e16653a734c8784c1851ad68b02f997b53ca82"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/deprecations/zipball/d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca",
-                "reference": "d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca",
+                "url": "https://api.github.com/repos/doctrine/deprecations/zipball/d2e16653a734c8784c1851ad68b02f997b53ca82",
+                "reference": "d2e16653a734c8784c1851ad68b02f997b53ca82",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.1 || ^8.0"
+                "php": "^7.4 || ^8.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<=7.5 || >=14"
@@ -1497,22 +1619,23 @@
             "homepage": "https://www.doctrine-project.org/",
             "support": {
                 "issues": "https://github.com/doctrine/deprecations/issues",
-                "source": "https://github.com/doctrine/deprecations/tree/1.1.6"
+                "source": "https://github.com/doctrine/deprecations/tree/1.2.0"
             },
-            "time": "2026-02-07T07:09:04+00:00"
+            "time": "2026-11-11T10:04:49+00:00",
+            "published-time": "2026-11-11T10:12:24+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -1553,7 +1676,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -1561,20 +1684,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00"
+            "time": "2026-12-02T09:50:32+00:00",
+            "published-time": "2026-12-02T09:53:45+00:00"
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.0",
+            "version": "2.19.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "322f70cc22cde7ea9919fb5e84d53f3b5396b870"
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/322f70cc22cde7ea9919fb5e84d53f3b5396b870",
-                "reference": "322f70cc22cde7ea9919fb5e84d53f3b5396b870",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
                 "shasum": ""
             },
             "require": {
@@ -1624,7 +1748,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.0"
+                "source": "https://github.com/filp/whoops/tree/2.19.4"
             },
             "funding": [
                 {
@@ -1632,7 +1756,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-01T12:00:00+00:00"
+            "time": "2026-12-04T01:02:35+00:00",
+            "published-time": "2026-12-04T01:15:19+00:00"
         },
         {
             "name": "jean85/pretty-package-versions",
@@ -1692,7 +1817,8 @@
                 "issues": "https://github.com/Jean85/pretty-package-versions/issues",
                 "source": "https://github.com/Jean85/pretty-package-versions/tree/2.1.1"
             },
-            "time": "2025-03-19T14:43:43+00:00"
+            "time": "2025-03-19T14:43:43+00:00",
+            "published-time": "2025-03-19T14:50:06+00:00"
         },
         {
             "name": "myclabs/deep-copy",
@@ -1752,20 +1878,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-11T10:17:44+00:00"
+            "time": "2026-08-11T10:17:44+00:00",
+            "published-time": "2026-08-11T10:29:20+00:00"
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -1807,42 +1934,43 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "nunomaduro/collision",
-            "version": "v8.9.5",
+            "version": "v8.9.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nunomaduro/collision.git",
-                "reference": "fb53eacd509a1d303858e2d20cfebf2d630254ec"
+                "reference": "68806f9257968f23775bee62970cb90925b79d51"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/fb53eacd509a1d303858e2d20cfebf2d630254ec",
-                "reference": "fb53eacd509a1d303858e2d20cfebf2d630254ec",
+                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/68806f9257968f23775bee62970cb90925b79d51",
+                "reference": "68806f9257968f23775bee62970cb90925b79d51",
                 "shasum": ""
             },
             "require": {
-                "filp/whoops": "^2.18.4",
-                "nunomaduro/termwind": "^2.4.0",
+                "filp/whoops": "^2.19.3",
+                "nunomaduro/termwind": "^2.4.1",
                 "php": "^8.2.0",
-                "symfony/console": "^7.4.14 || ^8.1.1"
+                "symfony/console": "^7.4.23 || ^8.1.11"
             },
             "conflict": {
                 "laravel/framework": "<11.48.0 || >=14.0.0",
                 "phpunit/phpunit": "<11.5.50 || >=14.0.0"
             },
             "require-dev": {
-                "brianium/paratest": "^7.8.5",
-                "larastan/larastan": "^3.10.0",
-                "laravel/framework": "^11.48.0 || ^12.56.0 || ^13.20.0",
-                "laravel/pint": "^1.29.3",
-                "orchestra/testbench-core": "^9.12.0 || ^10.12.1 || ^11.3.5",
-                "pestphp/pest": "^3.8.5 || ^4.7.5 || ^5.0.0",
-                "sebastian/environment": "^7.2.1 || ^8.1.2 || ^9.3.2"
+                "brianium/paratest": "^7.8.6",
+                "larastan/larastan": "^3.14.0",
+                "laravel/framework": "^11.57.1 || ^12.72.0 || ^13.40.0",
+                "laravel/pint": "^1.30.4",
+                "orchestra/testbench-core": "^9.24.0 || ^10.16.0 || ^11.6.0",
+                "pestphp/pest": "^3.8.7 || ^4.7.8 || ^5.3.5",
+                "sebastian/environment": "^7.2.1 || ^8.1.2 || ^9.3.3"
             },
             "type": "library",
             "extra": {
@@ -1905,35 +2033,36 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-07-15T19:09:14+00:00"
+            "time": "2026-11-10T17:06:52+00:00",
+            "published-time": "2026-11-10T17:23:22+00:00"
         },
         {
             "name": "nunomaduro/termwind",
-            "version": "v2.4.0",
+            "version": "v2.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nunomaduro/termwind.git",
-                "reference": "712a31b768f5daea284c2169a7d227031001b9a8"
+                "reference": "9b85ae4d802403bfc004ea633ce542bc262ee5c3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nunomaduro/termwind/zipball/712a31b768f5daea284c2169a7d227031001b9a8",
-                "reference": "712a31b768f5daea284c2169a7d227031001b9a8",
+                "url": "https://api.github.com/repos/nunomaduro/termwind/zipball/9b85ae4d802403bfc004ea633ce542bc262ee5c3",
+                "reference": "9b85ae4d802403bfc004ea633ce542bc262ee5c3",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
                 "php": "^8.2",
-                "symfony/console": "^7.4.4 || ^8.0.4"
+                "symfony/console": "^7.4.23 || ^8.1.11"
             },
             "require-dev": {
-                "illuminate/console": "^11.47.0",
-                "laravel/pint": "^1.27.1",
-                "mockery/mockery": "^1.6.12",
-                "pestphp/pest": "^2.36.0 || ^3.8.4 || ^4.3.2",
-                "phpstan/phpstan": "^1.12.32",
+                "illuminate/console": "^11.51 || ^12.70 || ^13.40",
+                "laravel/pint": "^1.30.4",
+                "mockery/mockery": "^1.6.15",
+                "pestphp/pest": "^2.36.1 || ^3.8.7 || ^4.7.8 || ^5.3.5",
+                "phpstan/phpstan": "^1.12.34",
                 "phpstan/phpstan-strict-rules": "^1.6.2",
-                "symfony/var-dumper": "^7.3.5 || ^8.0.4",
+                "symfony/var-dumper": "^7.4.22 || ^8.1.10",
                 "thecodingmachine/phpstan-strict-rules": "^1.0.0"
             },
             "type": "library",
@@ -1976,7 +2105,7 @@
             ],
             "support": {
                 "issues": "https://github.com/nunomaduro/termwind/issues",
-                "source": "https://github.com/nunomaduro/termwind/tree/v2.4.0"
+                "source": "https://github.com/nunomaduro/termwind/tree/v2.4.1"
             },
             "funding": [
                 {
@@ -1992,7 +2121,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-16T23:10:27+00:00"
+            "time": "2026-11-07T03:57:16+00:00",
+            "published-time": "2026-11-07T04:01:24+00:00"
         },
         {
             "name": "pestphp/pest",
@@ -2104,7 +2234,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-06T17:04:21+00:00"
+            "time": "2026-07-06T17:04:21+00:00",
+            "published-time": "2026-07-06T17:05:12+00:00"
         },
         {
             "name": "pestphp/pest-plugin",
@@ -2174,7 +2305,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2024-09-08T23:21:41+00:00"
+            "time": "2024-09-08T23:21:41+00:00",
+            "published-time": "2024-09-08T23:22:31+00:00"
         },
         {
             "name": "pestphp/pest-plugin-arch",
@@ -2244,7 +2376,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-04-16T22:59:48+00:00"
+            "time": "2025-04-16T22:59:48+00:00",
+            "published-time": "2025-04-16T23:00:12+00:00"
         },
         {
             "name": "pestphp/pest-plugin-mutate",
@@ -2316,7 +2449,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-22T07:54:40+00:00"
+            "time": "2024-09-22T07:54:40+00:00",
+            "published-time": "2024-09-22T07:57:50+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -2383,7 +2517,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-03-03T12:33:53+00:00"
+            "time": "2024-03-03T12:33:53+00:00",
+            "published-time": "2024-03-03T12:39:44+00:00"
         },
         {
             "name": "phar-io/version",
@@ -2434,7 +2569,8 @@
                 "issues": "https://github.com/phar-io/version/issues",
                 "source": "https://github.com/phar-io/version/tree/3.2.1"
             },
-            "time": "2022-02-21T01:04:05+00:00"
+            "time": "2022-02-21T01:04:05+00:00",
+            "published-time": "2022-02-21T01:04:30+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
@@ -2492,7 +2628,8 @@
                 "issues": "https://github.com/phpDocumentor/ReflectionCommon/issues",
                 "source": "https://github.com/phpDocumentor/ReflectionCommon/tree/2.2.1"
             },
-            "time": "2025-11-10T21:21:55+00:00"
+            "time": "2025-11-10T21:21:55+00:00",
+            "published-time": "2026-09-27T10:14:49+00:00"
         },
         {
             "name": "phpdocumentor/reflection-docblock",
@@ -2557,7 +2694,8 @@
                 "issues": "https://github.com/phpDocumentor/ReflectionDocBlock/issues",
                 "source": "https://github.com/phpDocumentor/ReflectionDocBlock/tree/6.0.3"
             },
-            "time": "2026-03-18T20:49:53+00:00"
+            "time": "2026-03-18T20:49:53+00:00",
+            "published-time": "2026-03-18T20:51:16+00:00"
         },
         {
             "name": "phpdocumentor/type-resolver",
@@ -2615,20 +2753,21 @@
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
                 "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
             },
-            "time": "2026-09-27T19:32:54+00:00"
+            "time": "2026-09-27T19:32:54+00:00",
+            "published-time": "2026-09-28T18:39:55+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.4.1",
+            "version": "2.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "af8e840551031d254cfdb3a18a62c3470a309c10"
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/af8e840551031d254cfdb3a18a62c3470a309c10",
-                "reference": "af8e840551031d254cfdb3a18a62c3470a309c10",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1bc0488cf416c438c4b2194bebf57840f16c1eb6",
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6",
                 "shasum": ""
             },
             "require": {
@@ -2660,17 +2799,18 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.4.1"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1"
             },
-            "time": "2026-10-30T19:36:28+00:00"
+            "time": "2026-12-03T16:54:54+00:00",
+            "published-time": "2026-12-03T17:01:37+00:00"
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.4",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/f20ce6f3c82556cfcfc086b152445a12d1d64fff",
-                "reference": "f20ce6f3c82556cfcfc086b152445a12d1d64fff",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -2726,7 +2866,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-28T22:38:53+00:00"
+            "time": "2026-12-04T09:27:29+00:00",
+            "published-time": "2026-12-04T09:28:08+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -2816,7 +2957,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-12-24T07:01:01+00:00"
+            "time": "2025-12-24T07:01:01+00:00",
+            "published-time": "2025-12-24T07:02:33+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -2889,7 +3031,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-02-02T13:52:54+00:00"
+            "time": "2026-02-02T13:52:54+00:00",
+            "published-time": "2026-02-02T13:54:13+00:00"
         },
         {
             "name": "phpunit/php-invoker",
@@ -2953,7 +3096,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T05:07:44+00:00"
+            "time": "2024-07-03T05:07:44+00:00",
+            "published-time": "2024-07-03T05:07:59+00:00"
         },
         {
             "name": "phpunit/php-text-template",
@@ -3013,7 +3157,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T05:08:43+00:00"
+            "time": "2024-07-03T05:08:43+00:00",
+            "published-time": "2024-07-03T05:08:52+00:00"
         },
         {
             "name": "phpunit/php-timer",
@@ -3073,7 +3218,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T05:09:35+00:00"
+            "time": "2024-07-03T05:09:35+00:00",
+            "published-time": "2024-07-03T05:09:48+00:00"
         },
         {
             "name": "phpunit/phpunit",
@@ -3167,7 +3313,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-07-06T14:52:39+00:00"
+            "time": "2026-07-06T14:52:39+00:00",
+            "published-time": "2026-07-06T14:53:42+00:00"
         },
         {
             "name": "psr/log",
@@ -3217,7 +3364,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -3268,7 +3416,8 @@
             "support": {
                 "source": "https://github.com/php-fig/simple-cache/tree/3.0.0"
             },
-            "time": "2021-10-29T13:26:27+00:00"
+            "time": "2021-10-29T13:26:27+00:00",
+            "published-time": "2021-10-29T13:27:19+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -3325,7 +3474,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:41:36+00:00"
+            "time": "2024-07-03T04:41:36+00:00",
+            "published-time": "2024-07-03T04:42:56+00:00"
         },
         {
             "name": "sebastian/code-unit",
@@ -3382,7 +3532,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-03-19T07:56:08+00:00"
+            "time": "2025-03-19T07:56:08+00:00",
+            "published-time": "2025-03-19T07:56:37+00:00"
         },
         {
             "name": "sebastian/code-unit-reverse-lookup",
@@ -3438,7 +3589,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:45:54+00:00"
+            "time": "2024-07-03T04:45:54+00:00",
+            "published-time": "2024-07-03T04:46:11+00:00"
         },
         {
             "name": "sebastian/comparator",
@@ -3530,7 +3682,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-01-24T09:26:40+00:00"
+            "time": "2026-01-24T09:26:40+00:00",
+            "published-time": "2026-01-24T09:27:07+00:00"
         },
         {
             "name": "sebastian/complexity",
@@ -3588,7 +3741,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:49:50+00:00"
+            "time": "2024-07-03T04:49:50+00:00",
+            "published-time": "2024-07-03T04:50:20+00:00"
         },
         {
             "name": "sebastian/diff",
@@ -3655,7 +3809,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:53:05+00:00"
+            "time": "2024-07-03T04:53:05+00:00",
+            "published-time": "2024-07-03T04:53:18+00:00"
         },
         {
             "name": "sebastian/environment",
@@ -3731,7 +3886,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-05-21T11:55:47+00:00"
+            "time": "2025-05-21T11:55:47+00:00",
+            "published-time": "2025-05-21T11:56:27+00:00"
         },
         {
             "name": "sebastian/exporter",
@@ -3821,7 +3977,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-09-24T06:12:51+00:00"
+            "time": "2025-09-24T06:12:51+00:00",
+            "published-time": "2025-09-24T06:14:38+00:00"
         },
         {
             "name": "sebastian/global-state",
@@ -3883,7 +4040,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:57:36+00:00"
+            "time": "2024-07-03T04:57:36+00:00",
+            "published-time": "2024-07-03T04:57:52+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
@@ -3941,7 +4099,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T04:58:38+00:00"
+            "time": "2024-07-03T04:58:38+00:00",
+            "published-time": "2024-07-03T04:58:50+00:00"
         },
         {
             "name": "sebastian/object-enumerator",
@@ -3999,7 +4158,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T05:00:13+00:00"
+            "time": "2024-07-03T05:00:13+00:00",
+            "published-time": "2024-07-03T05:00:34+00:00"
         },
         {
             "name": "sebastian/object-reflector",
@@ -4055,7 +4215,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-07-03T05:01:32+00:00"
+            "time": "2024-07-03T05:01:32+00:00",
+            "published-time": "2024-07-03T05:01:45+00:00"
         },
         {
             "name": "sebastian/recursion-context",
@@ -4131,7 +4292,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-08-13T04:42:22+00:00"
+            "time": "2025-08-13T04:42:22+00:00",
+            "published-time": "2025-08-13T04:42:55+00:00"
         },
         {
             "name": "sebastian/type",
@@ -4200,7 +4362,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-08-09T06:55:48+00:00"
+            "time": "2025-08-09T06:55:48+00:00",
+            "published-time": "2025-08-09T07:00:14+00:00"
         },
         {
             "name": "sebastian/version",
@@ -4254,7 +4417,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-09T05:16:32+00:00"
+            "time": "2024-10-09T05:16:32+00:00",
+            "published-time": "2024-10-09T05:17:00+00:00"
         },
         {
             "name": "staabm/side-effects-detector",
@@ -4306,20 +4470,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00"
+            "time": "2024-10-20T05:08:20+00:00",
+            "published-time": "2024-10-20T05:09:39+00:00"
         },
         {
             "name": "symfony/console",
-            "version": "v7.4.22",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "8012f842110b414fd1cc641adb0ed8423353b0bb"
+                "reference": "542ec4ffb13541c31917ba720a2204f23c8e8d08"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/8012f842110b414fd1cc641adb0ed8423353b0bb",
-                "reference": "8012f842110b414fd1cc641adb0ed8423353b0bb",
+                "url": "https://api.github.com/repos/symfony/console/zipball/542ec4ffb13541c31917ba720a2204f23c8e8d08",
+                "reference": "542ec4ffb13541c31917ba720a2204f23c8e8d08",
                 "shasum": ""
             },
             "require": {
@@ -4384,7 +4549,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v7.4.22"
+                "source": "https://github.com/symfony/console/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -4404,20 +4569,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T11:08:27+00:00"
+            "time": "2026-11-24T15:38:27+00:00",
+            "published-time": "2026-11-25T09:25:19+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d"
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/f3202fa1b5097b0af062dc978b32ecf63404e31d",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -4430,7 +4596,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -4455,7 +4621,7 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -4475,20 +4641,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-09-16T14:15:10+00:00",
+            "published-time": "2026-11-04T11:25:34+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.22",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "e13420a8e0a76bdde1e7be09f923e62ad13739f2"
+                "reference": "9e170627d10f300da6854be9efbfe3040f17716e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/e13420a8e0a76bdde1e7be09f923e62ad13739f2",
-                "reference": "e13420a8e0a76bdde1e7be09f923e62ad13739f2",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/9e170627d10f300da6854be9efbfe3040f17716e",
+                "reference": "9e170627d10f300da6854be9efbfe3040f17716e",
                 "shasum": ""
             },
             "require": {
@@ -4523,7 +4690,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.22"
+                "source": "https://github.com/symfony/finder/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -4543,7 +4710,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-19T16:56:54+00:00"
+            "time": "2026-11-27T13:38:24+00:00",
+            "published-time": "2026-11-27T14:43:29+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -4626,20 +4794,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00"
+            "time": "2026-04-10T16:19:22+00:00",
+            "published-time": "2026-04-26T14:44:50+00:00"
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -4688,7 +4857,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -4708,7 +4877,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-15T09:18:53+00:00"
+            "time": "2026-12-05T12:29:26+00:00",
+            "published-time": "2026-12-05T15:40:28+00:00"
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
@@ -4793,20 +4963,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-23T22:02:09+00:00"
+            "time": "2026-09-23T22:02:09+00:00",
+            "published-time": "2026-09-30T10:23:47+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -4858,7 +5029,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -4878,20 +5049,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00",
+            "published-time": "2026-12-05T15:40:28+00:00"
         },
         {
             "name": "symfony/process",
-            "version": "v7.4.22",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a"
+                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a",
-                "reference": "a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a",
+                "url": "https://api.github.com/repos/symfony/process/zipball/e88ac51768062ad548bf2f900c52231e7e83e475",
+                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475",
                 "shasum": ""
             },
             "require": {
@@ -4923,7 +5095,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v7.4.22"
+                "source": "https://github.com/symfony/process/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -4943,20 +5115,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:40:16+00:00"
+            "time": "2026-11-23T08:23:51+00:00",
+            "published-time": "2026-11-25T09:25:48+00:00"
         },
         {
             "name": "symfony/service-contracts",
-            "version": "v3.7.3",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/service-contracts.git",
-                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257"
+                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
-                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
+                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/052852a96fd5e5ebdb617dba22031e41a3300fb5",
+                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5",
                 "shasum": ""
             },
             "require": {
@@ -4974,7 +5147,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -5010,7 +5183,7 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/service-contracts/tree/v3.7.3"
+                "source": "https://github.com/symfony/service-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -5030,20 +5203,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-27T15:39:01+00:00"
+            "time": "2026-10-20T17:38:25+00:00",
+            "published-time": "2026-11-04T11:25:33+00:00"
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.22",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced"
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/8dff7da3a56638f1d189c5368183294102de4ced",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced",
+                "url": "https://api.github.com/repos/symfony/string/zipball/93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
                 "shasum": ""
             },
             "require": {
@@ -5101,7 +5275,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.22"
+                "source": "https://github.com/symfony/string/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -5121,7 +5295,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-23T16:51:52+00:00"
+            "time": "2026-11-25T18:09:18+00:00",
+            "published-time": "2026-11-27T14:42:23+00:00"
         },
         {
             "name": "ta-tikoma/phpunit-architecture-test",
@@ -5180,7 +5355,8 @@
                 "issues": "https://github.com/ta-tikoma/phpunit-architecture-test/issues",
                 "source": "https://github.com/ta-tikoma/phpunit-architecture-test/tree/0.8.7"
             },
-            "time": "2026-02-17T17:25:14+00:00"
+            "time": "2026-02-17T17:25:14+00:00",
+            "published-time": "2026-02-17T17:26:32+00:00"
         },
         {
             "name": "theseer/tokenizer",
@@ -5230,20 +5406,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-11-17T20:03:58+00:00"
+            "time": "2025-11-17T20:03:58+00:00",
+            "published-time": "2025-11-17T20:04:52+00:00"
         },
         {
             "name": "webmozart/assert",
-            "version": "2.5.0",
+            "version": "2.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webmozarts/assert.git",
-                "reference": "8a163706bbcac613733dba03f51e13b5eb1bb819"
+                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webmozarts/assert/zipball/8a163706bbcac613733dba03f51e13b5eb1bb819",
-                "reference": "8a163706bbcac613733dba03f51e13b5eb1bb819",
+                "url": "https://api.github.com/repos/webmozarts/assert/zipball/e578132c01bd0c64108386ab20d8217cd175ddec",
+                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec",
                 "shasum": ""
             },
             "require": {
@@ -5294,9 +5471,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webmozarts/assert/issues",
-                "source": "https://github.com/webmozarts/assert/tree/2.5.0"
+                "source": "https://github.com/webmozarts/assert/tree/2.5.1"
             },
-            "time": "2026-10-05T23:14:19+00:00"
+            "time": "2026-11-15T13:41:13+00:00",
+            "published-time": "2026-11-15T13:41:42+00:00"
         }
     ],
     "aliases": [],
@@ -5305,10 +5483,10 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.2",
+        "php": "^8.3",
         "ext-pdo": "*",
         "ext-pdo_sqlite": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

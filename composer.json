@@ -1,6 +1,6 @@
 {
     "name": "stougeiro/app",
-    "description": "A small PHP 8.2 modular application foundation for shared hosting.",
+    "description": "A small PHP 8.3 modular application foundation for shared hosting.",
     "type": "project",
     "minimum-stability": "stable",
     "prefer-stable": true,
@@ -12,7 +12,7 @@
         }
     ],
     "keywords": [
-        "php82",
+        "php83",
         "application",
         "shared-hosting",
         "apache",
@@ -41,29 +41,23 @@
         }
     },
     "require": {
-        "php": ">=8.2",
+        "php": "^8.3",
         "ext-pdo": "*",
         "ext-pdo_sqlite": "*",
-        "stougeiro/base": "^0.5.0",
+        "stougeiro/base": "^0.1",
         "stougeiro/base-contract": "^0.1.1",
-        "stougeiro/container": "^4.0",
-        "stougeiro/http": "^2.2",
-        "stougeiro/router": "^1.0",
-        "stougeiro/view": "^2.0",
-        "stougeiro/cache": "^2.0",
-        "stougeiro/session": "^2.0",
-        "stougeiro/event": "^1.0",
-        "stougeiro/pdo-database": "^1.0",
-        "stougeiro/support": "^2.0"
+        "stougeiro/container": "^0.1",
+        "stougeiro/http": "^0.1",
+        "stougeiro/router": "^0.1",
+        "stougeiro/view": "^0.1",
+        "stougeiro/cache": "^0.1",
+        "stougeiro/session": "^0.1",
+        "stougeiro/event": "^0.1",
+        "stougeiro/pdo-database": "^0.1"
     },
     "autoload-dev": {
         "psr-4": {
-            "Tests\\": "tests/",
-            "Sourcerer\\Tool\\Contract\\": "tools/contract/src/",
-            "Sourcerer\\Tool\\Manager\\": "tools/manager/src/",
-            "Sourcerer\\Tool\\Code\\": "tools/code/src/",
-            "Sourcerer\\Tool\\Schema\\": "tools/schema/src/",
-            "Sourcerer\\Tool\\Support\\": "tools/support/src/"
+            "Tests\\": "tests/"
         }
     },
     "require-dev": {
@@ -71,12 +65,10 @@
         "pestphp/pest": "^3.8"
     },
     "scripts": {
-        "stan": "vendor/bin/phpstan",
-        "pest": "vendor/bin/pest",
-        "cover": "vendor/bin/pest --coverage",
-        "cover:app": "vendor/bin/pest --coverage --coverage-filter=application",
-        "cover:code": "vendor/bin/pest tests/Feature/Code --coverage --coverage-filter=tools/code/src",
-        "cover:schema": "vendor/bin/pest tests/Feature/Schema --coverage --coverage-filter=tools/schema/src"
+        "stan": "@php vendor/bin/phpstan analyse -c phpstan.neon",
+        "test": "vendor/bin/pest",
+        "test:cover": "vendor/bin/pest --coverage --min=80",
+        "test:perf": "@php -d pcov.enabled=0 -d xdebug.mode=off vendor/bin/pest --testsuite=Performance"
     },
     "config": {
         "allow-plugins": {
