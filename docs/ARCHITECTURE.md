@@ -1,9 +1,11 @@
+[English](ARCHITECTURE.md) | [Português](ARCHITECTURE.pt.md)
+
 # App Architecture
 
 This document describes the application boundaries, the direction of
 dependencies, and where each kind of code should live.
 
-It targets small and medium PHP 8.2 applications running on shared hosting with
+It targets small and medium PHP 8.3 applications running on shared hosting with
 Apache/FPM or mod_php. It is not a design for long-running runtimes such as
 Swoole, and it does not define how third-party installable modules are authored.
 
@@ -73,14 +75,6 @@ Nothing under `application/` should be exposed by the web server.
 | Public CSS/assets | `public/assets` |
 | Application configuration | `application/config` |
 | Tests | `tests` |
-| Shared tool contracts | `tools/contract` |
-| Pluggable CLI runtime | `tools/manager` |
-| Code tool source | `tools/code` |
-| Schema tool source | `tools/schema` |
-| Tool entrypoint | `./sourcerer` |
-| Shared tool support | `tools/support` |
-| Tool local control/config | `.sourcerer/<tool>` (local only) |
-| Schema versioned state | `schema/<database>` |
 
 Prefer the smallest location that matches the responsibility. Do not put
 business rules in providers, and do not put runtime services in `public`.
@@ -172,7 +166,8 @@ Use a provider when the application needs to:
 
 Do not use a provider for routes, controllers, views or domain rules.
 
-Providers are listed explicitly in `application/config/app.php`.
+Providers extend `STDW\Contract\Container\ServiceProviderAbstract` and are listed
+explicitly in `application/config/app.php`.
 
 ## Controllers and HTTP
 
@@ -180,10 +175,14 @@ Local controllers extend `App\Core\Http\ControllerAbstract`. Installed modules
 should extend `Sourcerer\Contract\Http\ControllerAbstract` through their own
 package.
 
-Controllers declare the verbs they answer:
+Controllers are request-scoped. Do not share controller instances between
+requests.
+
+Controllers declare the verbs they answer with `HttpMethodInterface` values:
 
 ```php
-protected array $allowed = ['get'];
+/** @var list<HttpMethodInterface> */
+protected array $allowed = [HttpMethod::Get];
 ```
 
 `OPTIONS` is always answered by the controller base with `204 No Content` and an
@@ -297,8 +296,9 @@ From the repository root:
 ```bash
 composer validate --strict
 composer stan
-composer pest
-composer cover:code
+composer test
+composer test:cover
+composer test:perf
 ```
 
 Tests must verify observable behavior:
@@ -308,9 +308,9 @@ Tests must verify observable behavior:
 - error pages;
 - log classification;
 - security headers;
-- fallback behavior where applicable;
-- Code tool configuration, transfer isolation, backups and rollback;
-- Schema tool inspection, hashing, Genesis and artifact generation.
+- CSRF and rate limiting;
+- entrypoint and maintenance behavior;
+- fallback behavior where applicable.
 
 Do not test private implementation details or internal call order unless that
 order is the behavior being protected.
@@ -335,72 +335,6 @@ vendor/        → Composer dependencies outside the web root
 
 `vendor/` is generated outside the server and copied with the application. The
 shared host does not need Composer at runtime.
-
-The optional Code tool automates this transfer with per-target layout,
-maintenance mode, verification, remote backups and rollback. The manual flow
-remains valid. See [Code tool](CODE.md).
-
-## Tools
-
-Tools are repository tooling, not an application layer. They are independent
-from the application runtime: they do not load its bootstrap, container or
-providers.
-
-```text
-./sourcerer
-    ↓
-tools/manager
-    ↓
-tools/contract
-    ↑
-tools/code
-tools/schema
-tools/support
-```
-
-The rules are:
-
-- `tools/contract` holds shared tool contracts (`Sourcerer\Tool\Contract`);
-- `tools/manager` holds the CLI runtime (`Sourcerer\Tool\Manager`);
-- `tools/support` holds shared tool support (`Sourcerer\Tool\Support`);
-- each tool lives in `tools/<tool>`; `tools/code` (`Sourcerer\Tool\Code`) and
-  `tools/schema` (`Sourcerer\Tool\Schema`) are the current tools;
-- tools are registered explicitly in `tools/manager/tools.php`;
-- the manager owns `install` and `operator`; every tool exposes
-  `install(string $projectRoot): array` and receives the project root through
-  `commands(string $projectRoot)`;
-- the shared operator identity lives in `.sourcerer/operator.json`;
-- `./sourcerer install` prepares the local `.sourcerer/` layout;
-- tools must not require `application/`, `stougeiro/base`, the application
-  bootstrap or its container;
-- tools must not be uploaded to the server;
-- `.sourcerer/` holds local tool control/config/state and is ignored by Git;
-  remote `.deploy/` remains deployment state on the server;
-- SSH keys and environment values stay outside version control.
-
-The Code tool deploys only:
-
-```text
-application/   → target root
-public/        → target webroot
-vendor/        → target root
-```
-
-Each target declares `root`, `webroot`, `url` and SSH settings in
-`.sourcerer/code/config.json`.
-The Code tool validates paths and target address uniqueness, applies maintenance
-mode, creates remote backups and supports rollback.
-
-### Change scope
-
-The normal application change scope is `application/*` and `public/*`.
-
-Tool changes must follow the `tools/contract`, `tools/manager` and
-`tools/<tool>` boundaries. Application work must not refactor, move, rename or
-opportunistically "fix" tooling.
-
-See [Code tool](CODE.md) and [Schema tool](SCHEMA.md) for configuration and
-command reference.
 
 ## Anti-patterns
 
