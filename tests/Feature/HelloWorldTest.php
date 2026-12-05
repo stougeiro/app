@@ -26,3 +26,10 @@ test('unknown route returns 404', function () {
 
     expect($response->getStatus())->toBe(404);
 });
+
+test('hello world route configuration maps the root to its controller', function () {
+    $routes = require dirname(__DIR__, 2) . '/application/module/HelloWorld/Config/routes.php';
+
+    expect($routes)->toHaveKey('/')
+        ->and($routes['/'])->toBe(\App\HelloWorld\Controller\HelloWorldController::class);
+});

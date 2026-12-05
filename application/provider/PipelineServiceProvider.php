@@ -3,7 +3,7 @@
 namespace App\Provider;
 
 use STDW\Contract\Container\ContainerInterface;
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 use STDW\Contract\Http\MiddlewareInterface;
 use STDW\Contract\Http\MiddlewareManagerInterface;
 use STDW\Contract\Http\RequestHandlerInterface;
@@ -22,7 +22,7 @@ use function Sourcerer\config;
  * chain is assembled here: the globals at the front and the dispatcher as the
  * final handler.
  */
-final class PipelineServiceProvider extends ServiceProviderAbstracted
+final class PipelineServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {
@@ -49,7 +49,7 @@ final class PipelineServiceProvider extends ServiceProviderAbstracted
 
     public function boot(): void
     {
-        /** @var MiddlewareManagerInterface $manager */
+        /** @var MiddlewareManager $manager */
         $manager = $this->container->get(MiddlewareManagerInterface::class);
 
         /** @var array<int, class-string<MiddlewareInterface>> $middlewares */

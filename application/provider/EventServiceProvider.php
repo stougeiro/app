@@ -2,13 +2,13 @@
 
 namespace App\Provider;
 
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 use STDW\Contract\Event\EventManagerInterface;
 
 use Sourcerer\Path;
 
 
-final class EventServiceProvider extends ServiceProviderAbstracted
+final class EventServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {

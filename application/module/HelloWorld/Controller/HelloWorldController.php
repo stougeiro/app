@@ -4,6 +4,8 @@ namespace App\HelloWorld\Controller;
 
 use App\Core\Http\ControllerAbstract;
 
+use Sourcerer\Contract\Http\HttpMethod;
+use Sourcerer\Contract\Http\HttpMethodInterface;
 use STDW\Contract\Http\ResponseInterface;
 
 
@@ -12,8 +14,8 @@ use STDW\Contract\Http\ResponseInterface;
  */
 final class HelloWorldController extends ControllerAbstract
 {
-    /** @var list<string> */
-    protected array $allowed = ['get'];
+    /** @var list<HttpMethodInterface> */
+    protected array $allowed = [HttpMethod::Get];
 
 
     /**

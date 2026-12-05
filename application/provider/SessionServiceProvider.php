@@ -3,7 +3,7 @@
 namespace App\Provider;
 
 use STDW\Contract\Container\ContainerInterface;
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 use STDW\Contract\Session\FlashInterface;
 use STDW\Contract\Session\SessionConfigInterface;
 use STDW\Contract\Session\SessionInterface;
@@ -14,7 +14,7 @@ use STDW\Session\SessionConfig;
 use function Sourcerer\config;
 
 
-final class SessionServiceProvider extends ServiceProviderAbstracted
+final class SessionServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {

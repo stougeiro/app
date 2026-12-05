@@ -23,6 +23,10 @@ final class ArraySession implements SessionInterface
         return 'test-session';
     }
 
+    public function regenerate(): void
+    {
+    }
+
     public function has(string $key): bool
     {
         return array_key_exists($key, $this->data);

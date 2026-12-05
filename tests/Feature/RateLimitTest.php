@@ -3,7 +3,8 @@
 use App\Core\Security\RateLimit;
 use App\Core\Security\Middleware\RateLimitMiddleware;
 use Sourcerer\Contract\Error\HttpException;
-use Sourcerer\Http\Kernel;
+use STDW\Container\Container;
+use STDW\Contract\Cache\CacheInterface;
 use STDW\Http\Response;
 use Tests\Fixtures\ArrayCache;
 use Tests\Fixtures\FakeRequest;
@@ -17,9 +18,10 @@ test('rate limit allows requests below the limit and rejects the next', function
 });
 
 test('rate limit factory builds a limiter from the container', function () {
-    Kernel::create()->handle(new FakeRequest('GET', 'http://localhost/'));
+    $container = new Container();
+    $container->singleton(CacheInterface::class, fn () => new ArrayCache());
 
-    $limiter = RateLimit::factory(container());
+    $limiter = RateLimit::factory($container);
     $client = 'factory-client-'. bin2hex(random_bytes(8));
 
     for ($i = 0; $i < 60; $i++) {

@@ -1,5 +1,6 @@
 parameters:
     level: 9
+    phpVersion: 80300
     paths:
         - application/module
         - application/bootstrap
@@ -7,13 +8,6 @@ parameters:
         - application/database
         - application/provider
         - public
-        - tools/contract/src
-        - tools/code/src
-        - tools/schema/src
-        - tools/support/src
-        - tools/manager/src
-        - tools/manager/console.php
-        - tools/manager/tools.php
     excludePaths:
         - application/module/*/View/*
     bootstrapFiles:

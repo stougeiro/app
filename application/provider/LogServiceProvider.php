@@ -4,14 +4,14 @@ namespace App\Provider;
 
 use App\Core\Log\ClassifiedLog;
 
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 
 use Sourcerer\Contract\Log\LogInterface;
 use Sourcerer\Log\Log;
 use Sourcerer\Path;
 
 
-final class LogServiceProvider extends ServiceProviderAbstracted
+final class LogServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {

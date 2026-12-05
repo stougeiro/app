@@ -2,7 +2,7 @@
 
 namespace App\Provider;
 
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 use STDW\Contract\Pdo\ConnectionInterface;
 use STDW\Contract\Pdo\DriverInterface;
 use STDW\Pdo\ConnectionRegistry;
@@ -10,7 +10,7 @@ use STDW\Pdo\ConnectionRegistry;
 use function Sourcerer\config;
 
 
-final class DatabaseServiceProvider extends ServiceProviderAbstracted
+final class DatabaseServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {

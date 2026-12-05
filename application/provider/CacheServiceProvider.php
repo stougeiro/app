@@ -2,7 +2,7 @@
 
 namespace App\Provider;
 
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 use STDW\Cache\Cache;
 use STDW\Cache\CacheConfig;
 use STDW\Contract\Cache\CacheInterface;
@@ -13,7 +13,7 @@ use function Sourcerer\config;
 /**
  * Cache: the vendor cache service, configured from config/cache.php.
  */
-final class CacheServiceProvider extends ServiceProviderAbstracted
+final class CacheServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     {

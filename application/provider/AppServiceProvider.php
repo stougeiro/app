@@ -2,10 +2,10 @@
 
 namespace App\Provider;
 
-use STDW\Contract\Container\ServiceProviderAbstracted;
+use STDW\Contract\Container\ServiceProviderAbstract;
 
 
-final class AppServiceProvider extends ServiceProviderAbstracted
+final class AppServiceProvider extends ServiceProviderAbstract
 {
     public function register(): void
     { }
