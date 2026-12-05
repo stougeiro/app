@@ -52,7 +52,5 @@ coverage/
 /application/storage/*.sqlite-shm
 /application/storage/*.sqlite-journal
 
-# Sourcerer platform (local control)
-/.sourcerer/
 
 !.gitkeep
