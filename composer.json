@@ -68,7 +68,10 @@
         "stan": "@php vendor/bin/phpstan analyse -c phpstan.neon",
         "test": "vendor/bin/pest",
         "test:cover": "vendor/bin/pest --coverage --min=80",
-        "test:perf": "@php -d pcov.enabled=0 -d xdebug.mode=off vendor/bin/pest --testsuite=Performance"
+        "test:perf": "@php -d pcov.enabled=0 -d xdebug.mode=off vendor/bin/pest --testsuite=Performance",
+        "post-create-project-cmd": [
+            "@php -r \"if (!file_exists('application/env.json')) { copy('application/env-example.json', 'application/env.json'); }\""
+        ]
     },
     "config": {
         "allow-plugins": {
