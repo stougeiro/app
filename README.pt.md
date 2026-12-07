@@ -47,21 +47,36 @@ para regras de contribuição.
 
 ## 📦 Instalação
 
-Instale via Composer:
+### Criar uma nova aplicação
+
+Use o Composer `create-project`:
 
 ```bash
-git clone https://github.com/stougeiro/app.git
-cd app
-
-composer install
-cp application/env-example.json application/env.json
+composer create-project stougeiro/app minha-app
+cd minha-app
 ```
 
-Para dependências de produção, gere o vendor externamente:
+O pacote cria `application/env.json` a partir do exemplo automaticamente.
+
+Para dependências de produção, gere o vendor fora do servidor:
 
 ```bash
 composer install --no-dev --optimize-autoloader
 ```
+
+### Contribuir com o app
+
+Clone o repositório upstream e instale as dependências de desenvolvimento:
+
+```bash
+git clone https://github.com/stougeiro/app.git
+cd app
+composer install
+cp application/env-example.json application/env.json
+```
+
+Esse clone é um checkout de desenvolvimento do repositório upstream. Para
+iniciar uma nova aplicação, use `composer create-project`.
 
 ### Requisitos
 

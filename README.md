@@ -46,21 +46,36 @@ rules.
 
 ## 📦 Installation
 
-Install via Composer:
+### Create a new application
+
+Use Composer `create-project`:
 
 ```bash
-git clone https://github.com/stougeiro/app.git
-cd app
-
-composer install
-cp application/env-example.json application/env.json
+composer create-project stougeiro/app my-app
+cd my-app
 ```
 
-For production dependencies, generate the vendor externally:
+The package creates `application/env.json` from the example automatically.
+
+For production dependencies, generate the vendor outside the server:
 
 ```bash
 composer install --no-dev --optimize-autoloader
 ```
+
+### Contributing to the app
+
+Clone the upstream repository and install development dependencies:
+
+```bash
+git clone https://github.com/stougeiro/app.git
+cd app
+composer install
+cp application/env-example.json application/env.json
+```
+
+This clone is a development checkout of the upstream repository. To start a
+new application, use `composer create-project` instead.
 
 ### Requirements
 
