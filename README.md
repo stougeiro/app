@@ -22,13 +22,11 @@ The goal is an explicit, inspectable application with no hidden module
 discovery, no build step required at runtime, and predictable behavior on
 ordinary shared servers.
 
-## Reference
+See [Architecture](docs/ARCHITECTURE.md) for boundaries, dependency direction
+and where each kind of code belongs. See [AGENTS](AGENTS.md) for contributor
+rules.
 
-- [Architecture](docs/ARCHITECTURE.md): boundaries, dependency direction and
-  where each kind of code belongs.
-- [AGENTS](AGENTS.md): operational rules for agents and contributors.
-
-## Features
+## ✨ Features
 
 - **Shared-hosting layout**: application in `application/`, web root in `public/`.
 - **Explicit wiring**: providers and modules are registered in
@@ -46,15 +44,9 @@ ordinary shared servers.
   inside the image.
 - **Quality tooling**: PHPStan Level 9 and a Pest suite.
 
-## Requirements
+## 📦 Installation
 
-- PHP 8.3 or newer.
-- `ext-json`.
-- `ext-pdo_sqlite` for the default database configuration.
-- Apache with `mod_rewrite` for the front controller.
-- A writable [application/storage](application/storage) directory.
-
-## Installation
+Install via Composer:
 
 ```bash
 git clone https://github.com/stougeiro/app.git
@@ -70,7 +62,15 @@ For production dependencies, generate the vendor externally:
 composer install --no-dev --optimize-autoloader
 ```
 
-## Layout
+### Requirements
+
+- PHP 8.3 or newer.
+- `ext-json`.
+- `ext-pdo_sqlite` for the default database configuration.
+- Apache with `mod_rewrite` for the front controller.
+- A writable [application/storage](application/storage) directory.
+
+## 🧱 Layout
 
 ```text
 .
@@ -90,7 +90,7 @@ composer install --no-dev --optimize-autoloader
 
 Nothing under `application/` should be exposed by the web server.
 
-## Configuration
+## ⚙️ Configuration
 
 The environment file lives at `application/env.json` and is not versioned.
 Use [application/env-example.json](application/env-example.json) as the starting
@@ -99,7 +99,7 @@ point.
 Application configuration lives in `application/config/*.php`. Providers and
 modules are listed explicitly in `application/config/app.php`.
 
-## Development
+## 🛠️ Development
 
 Docker is a development environment, not a production requirement.
 
@@ -113,7 +113,7 @@ curl -i http://localhost/missing
 The development container uses PHP 8.3 + Apache, serves `public/` as the
 document root and keeps `vendor/` inside the image.
 
-## Production
+## 🚀 Production
 
 Build dependencies outside the server:
 
@@ -133,7 +133,18 @@ The shared host does not need Composer at runtime. Keep
 `application/env.json`, `application/storage/` and secrets outside version
 control.
 
-## Testing
+## ⚡ Performance
+
+The application includes a performance regression suite:
+
+```bash
+composer test:perf
+```
+
+It measures cold and warm HelloWorld requests without PCOV or Xdebug. It is a
+regression check, not a capacity benchmark.
+
+## 🧪 Testing
 
 From the repository root:
 
@@ -159,6 +170,29 @@ Tests must verify observable behavior:
 Do not test private implementation details or internal call order unless that
 order is the behavior being protected.
 
-## License
+## 🧠 Why?
 
-MIT.
+App exists to make development and maintenance on shared hosting predictable
+and sustainable.
+
+- **Module-oriented structure**: each module owns its routes, middleware,
+  controllers and views.
+- **Explicit wiring**: providers and modules are registered directly, with no
+  hidden discovery.
+- **Reusable contracts**: shared boundaries live in `stougeiro/base-contract`.
+- **Simple FPM runtime**: the request lifecycle comes from `stougeiro/base`.
+- **Predictable layout**: application code stays outside `public/`, and no build
+  step is required at runtime.
+- **Low operational complexity**: shared hosting does not need to be
+  complicated.
+
+The goal is an application that is easy to inspect, extend and maintain over
+time.
+
+## 🤝 Contributions
+
+Contributions are welcome. Feel free to open issues or submit pull requests.
+
+<br>
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="170"/>](https://www.buymeacoffee.com/stougeiro)

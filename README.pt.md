@@ -22,13 +22,11 @@ O objetivo é uma aplicação explícita e inspecionável, sem descoberta oculta
 módulos, sem etapa de build obrigatória em runtime e com comportamento
 previsível em servidores compartilhados comuns.
 
-## Referência
+Veja [Arquitetura](docs/ARCHITECTURE.pt.md) para fronteiras, direção de
+dependências e onde cada tipo de código deve ficar. Veja [AGENTS](AGENTS.md)
+para regras de contribuição.
 
-- [Arquitetura](docs/ARCHITECTURE.pt.md): fronteiras, direção de dependências e
-  onde cada tipo de código deve ficar.
-- [AGENTS](AGENTS.md): regras operacionais para agentes e contribuidores.
-
-## Recursos
+## ✨ Recursos
 
 - **Layout shared hosting**: aplicação em `application/`, raiz web em `public/`.
 - **Wiring explícito**: providers e módulos são registrados em
@@ -47,15 +45,9 @@ previsível em servidores compartilhados comuns.
   imagem.
 - **Ferramentas de qualidade**: PHPStan nível 9 e suíte Pest.
 
-## Requisitos
+## 📦 Instalação
 
-- PHP 8.3 ou superior.
-- `ext-json`.
-- `ext-pdo_sqlite` para a configuração de banco padrão.
-- Apache com `mod_rewrite` para o front controller.
-- Diretório [application/storage](application/storage) gravável.
-
-## Instalação
+Instale via Composer:
 
 ```bash
 git clone https://github.com/stougeiro/app.git
@@ -71,7 +63,15 @@ Para dependências de produção, gere o vendor externamente:
 composer install --no-dev --optimize-autoloader
 ```
 
-## Layout
+### Requisitos
+
+- PHP 8.3 ou superior.
+- `ext-json`.
+- `ext-pdo_sqlite` para a configuração de banco padrão.
+- Apache com `mod_rewrite` para o front controller.
+- Diretório [application/storage](application/storage) gravável.
+
+## 🧱 Layout
 
 ```text
 .
@@ -91,7 +91,7 @@ composer install --no-dev --optimize-autoloader
 
 Nada em `application/` deve ser exposto pelo servidor web.
 
-## Configuração
+## ⚙️ Configuração
 
 O arquivo de ambiente fica em `application/env.json` e não é versionado. Use
 [application/env-example.json](application/env-example.json) como ponto de
@@ -100,7 +100,7 @@ partida.
 A configuração da aplicação fica em `application/config/*.php`. Providers e
 módulos são listados explicitamente em `application/config/app.php`.
 
-## Desenvolvimento
+## 🛠️ Desenvolvimento
 
 Docker é ambiente de desenvolvimento, não requisito de produção.
 
@@ -114,7 +114,7 @@ curl -i http://localhost/missing
 O container de desenvolvimento usa PHP 8.3 + Apache, serve `public/` como
 document root e mantém `vendor/` dentro da imagem.
 
-## Produção
+## 🚀 Produção
 
 Gere as dependências fora do servidor:
 
@@ -133,7 +133,18 @@ vendor/        → dependências Composer fora da raiz web
 O servidor compartilhado não precisa de Composer em runtime. Mantenha
 `application/env.json`, `application/storage/` e segredos fora do versionamento.
 
-## Testes
+## ⚡ Performance
+
+A aplicação inclui uma suíte de regressão de performance:
+
+```bash
+composer test:perf
+```
+
+Ela mede requisições HelloWorld frias e quentes, sem PCOV ou Xdebug. É um teste
+de regressão, não um benchmark de capacidade.
+
+## 🧪 Testes
 
 Na raiz do repositório:
 
@@ -159,6 +170,31 @@ Os testes devem verificar comportamento observável:
 Não teste detalhes privados de implementação nem ordem interna de chamadas,
 exceto quando essa ordem for o comportamento protegido.
 
-## Licença
+## 🧠 Por quê?
 
-MIT.
+O App existe para tornar o desenvolvimento e a manutenção em hospedagem
+compartilhada previsíveis e sustentáveis.
+
+- **Estrutura module-oriented**: cada módulo é dono das suas rotas, middleware,
+  controllers e views.
+- **Wiring explícito**: providers e módulos são registrados diretamente, sem
+  descoberta oculta.
+- **Contratos reutilizáveis**: as fronteiras compartilhadas vivem em
+  `stougeiro/base-contract`.
+- **Runtime FPM simples**: o ciclo de vida da requisição vem de
+  `stougeiro/base`.
+- **Layout previsível**: o código da aplicação fica fora de `public/` e não há
+  etapa de build obrigatória em runtime.
+- **Baixa complexidade operacional**: hospedagem compartilhada não precisa ser
+  complicada.
+
+O objetivo é uma aplicação fácil de inspecionar, estender e manter ao longo do
+tempo.
+
+## 🤝 Contribuições
+
+Contribuições são bem-vindas. Abra issues ou envie pull requests.
+
+<br>
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="170"/>](https://www.buymeacoffee.com/stougeiro)
